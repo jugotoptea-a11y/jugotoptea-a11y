@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0B1325" />
+      <stop offset="100%" stop-color="#090D18" />
+    </linearGradient>
+
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.6" />
+    </pattern>
+
+    <style>
+      .header {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #38BDF8;
+        letter-spacing: 2px;
+      }
+      .card-title {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-size: 19px;
+        font-weight: 700;
+        fill: #F8FAFC;
+      }
+      .card-sub {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-size: 13px;
+        fill: #94A3B8;
+      }
+      .mono-label {
+        font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+        font-size: 12px;
+        fill: #CBD5E1;
+      }
+      .mono-val {
+        font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+      }
+      .flow-line {
+        stroke-dasharray: 8 8;
+        animation: flow 3s linear infinite;
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 32; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <rect width="1200" height="290" rx="16" fill="url(#bgCard)" />
+  <rect width="1200" height="290" rx="16" fill="url(#gridPattern)" />
+  <rect x="1" y="1" width="1198" height="288" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Section Header -->
+  <g transform="translate(36, 34)">
+    <circle cx="8" cy="-4" r="4" fill="#38BDF8" />
+    <text x="22" y="0" class="header">SYSTEM ARCHITECTURE // CORE ENGINEERING PILLARS</text>
+    <line x1="435" y1="-4" x2="1128" y2="-4" stroke="#1E293B" stroke-width="1.2" />
+  </g>
+
+  <!-- Connector Pipeline Between Pillars -->
+  <line x1="390" y1="158" x2="420" y2="158" stroke="#38BDF8" stroke-width="2" class="flow-line" />
+  <line x1="780" y1="158" x2="810" y2="158" stroke="#8B5CF6" stroke-width="2" class="flow-line" />
+
+  <!-- Pillar 1: Frontend UI/UX -->
+  <g transform="translate(36, 56)">
+    <rect width="354" height="202" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="354" height="4" rx="2" fill="url(#cyanGrad)" />
+
+    <text x="24" y="36" class="card-title">01 · Frontend &amp; UI Engineering</text>
+    <text x="24" y="58" class="card-sub">Interfaces reactivas, accesibles y diseño moderno</text>
+
+    <!-- Progress / Telemetry Bars -->
+    <g transform="translate(24, 86)">
+      <text x="0" y="0" class="mono-label">React.js &amp; SPA Architecture</text>
+      <text x="268" y="0" class="mono-val" fill="#38BDF8">CORE</text>
+      <rect x="0" y="8" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="8" width="275" height="6" rx="3" fill="url(#cyanGrad)" />
+
+      <text x="0" y="38" class="mono-label">JavaScript (ES6+) / DOM</text>
+      <text x="255" y="38" class="mono-val" fill="#38BDF8">SOLID</text>
+      <rect x="0" y="46" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="46" width="285" height="6" rx="3" fill="url(#cyanGrad)" />
+
+      <text x="0" y="76" class="mono-label">Tailwind CSS / Responsive Design</text>
+      <text x="268" y="76" class="mono-val" fill="#38BDF8">FAST</text>
+      <rect x="0" y="84" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="84" width="265" height="6" rx="3" fill="url(#cyanGrad)" />
+    </g>
+  </g>
+
+  <!-- Pillar 2: Backend & APIs -->
+  <g transform="translate(423, 56)">
+    <rect width="354" height="202" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="354" height="4" rx="2" fill="url(#purpleGrad)" />
+
+    <text x="24" y="36" class="card-title">02 · Backend &amp; Logic Services</text>
+    <text x="24" y="58" class="card-sub">APIs RESTful, lógica de negocio y automatización</text>
+
+    <g transform="translate(24, 86)">
+      <text x="0" y="0" class="mono-label">Node.js &amp; Backend Runtime</text>
+      <text x="268" y="0" class="mono-val" fill="#C084FC">CORE</text>
+      <rect x="0" y="8" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="8" width="268" height="6" rx="3" fill="url(#purpleGrad)" />
+
+      <text x="0" y="38" class="mono-label">Python · Algorithms &amp; Scripting</text>
+      <text x="255" y="38" class="mono-val" fill="#C084FC">SOLID</text>
+      <rect x="0" y="46" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="46" width="282" height="6" rx="3" fill="url(#purpleGrad)" />
+
+      <text x="0" y="76" class="mono-label">REST API Integration &amp; Auth</text>
+      <text x="250" y="76" class="mono-val" fill="#C084FC">ACTIVE</text>
+      <rect x="0" y="84" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="84" width="258" height="6" rx="3" fill="url(#purpleGrad)" />
+    </g>
+  </g>
+
+  <!-- Pillar 3: Data & Workflow -->
+  <g transform="translate(810, 56)">
+    <rect width="354" height="202" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="354" height="4" rx="2" fill="url(#emeraldGrad)" />
+
+    <text x="24" y="36" class="card-title">03 · Data Layer &amp; DevOps Flow</text>
+    <text x="24" y="58" class="card-sub">Modelado relacional, consultas SQL y control Git</text>
+
+    <g transform="translate(24, 86)">
+      <text x="0" y="0" class="mono-label">PostgreSQL &amp; MySQL Modeling</text>
+      <text x="268" y="0" class="mono-val" fill="#34D399">CORE</text>
+      <rect x="0" y="8" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="8" width="272" height="6" rx="3" fill="url(#emeraldGrad)" />
+
+      <text x="0" y="38" class="mono-label">SQL Query Optimization &amp; Joins</text>
+      <text x="250" y="38" class="mono-val" fill="#34D399">FOCUS</text>
+      <rect x="0" y="46" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="46" width="260" height="6" rx="3" fill="url(#emeraldGrad)" />
+
+      <text x="0" y="76" class="mono-label">Git / GitHub / VS Code Workflow</text>
+      <text x="255" y="76" class="mono-val" fill="#34D399">DAILY</text>
+      <rect x="0" y="84" width="306" height="6" rx="3" fill="#1E293B" />
+      <rect x="0" y="84" width="290" height="6" rx="3" fill="url(#emeraldGrad)" />
+    </g>
+  </g>
+</svg>
