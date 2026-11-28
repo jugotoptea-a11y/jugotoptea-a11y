@@ -15,12 +15,16 @@
 
 ### 👨‍💻 Sobre mí
 
+<img align="right" src="./assets/sebastian-barrios.png" alt="Retrato de Sebastián Barrios, estudiante de Ingeniería en Sistemas en la CUC" width="210" />
+
 Soy estudiante de **cuarto semestre de Ingeniería en Sistemas** en la **Universidad de la Costa (CUC)**. Me enfoco en el diseño y desarrollo de aplicaciones web interactivas de extremo a extremo, combinando interfaces modernas y responsivas en el frontend con arquitecturas backend sólidas y modelado de bases de datos relacionales.
 
 - 🔭 **Enfoque actual:** Desarrollo de aplicaciones web interactivas con **React**, **Node.js**, **Python** y bases de datos **SQL**.
 - 🌱 **Aprendiendo y profundizando en:** Arquitectura full-stack, optimización de consultas SQL y diseño de interfaces con **Tailwind CSS**.
 - 💬 **Pregúntame sobre:** Desarrollo web (Frontend & Backend), **JavaScript**, **Python** y modelado de bases de datos.
 - 📫 **Contacto directo:** [sbarriosb@cuc.edu.co](mailto:sbarriosb@cuc.edu.co) · [jugotoptea@gmail.com](mailto:jugotoptea@gmail.com)
+
+<br clear="right" />
 
 ---
 
